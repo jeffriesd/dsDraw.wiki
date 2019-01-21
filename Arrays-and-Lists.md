@@ -1,3 +1,10 @@
+# Arrays
+Arrays are created using the _array_ keyword. They are represented as series of cells with indices and values. Their values can be floats or integers (mixed types is ok). Arrays can be extended or contracted, and their contents can be copied to other arrays.
+
+# (Linked) Lists
+Linked lists are created using the _list_ keyword. Like arrays, lists consist of cells or nodes. List nodes also have indices which are assigned increasing numerically by default.
+
+
 ## Configuration
 Settings for arrays/lists:  
 * **ff/fontFamily:** set font family (HTML font family)  
@@ -32,6 +39,13 @@ Otherwise it is filled to newLength with random values.
 myarr123.resize 5
 ```
 
+### copy(string destLabel, [int numCopy], [int srcIndex], [int destIndex]):
+###### Precondition: Input is checked and command fails if _destLabel_ fails to reference an object or doesn't reference an array. Indices are also checked.
+
+###### Defaults: _numCopy_: length of this array, _srcIndex_: 0, _destIndex_: 0
+
+Copies the contents from this array to the array referred to by _destLabel_. Copying begins at _srcIndex_ at ends at __min__(_srcIndex_ + _numCopy_, _this.length_). Copied values replace the contents of the destination array starting at _destIndex_ and ending at __min__(_destIndex_ + _numCopy_, _this.length_)
+
 ### swap(int i, int j):
 ###### Precondition: Input is checked and command fails if either i or j is < 0 or >= array length.
 Swap cells at indices i and j. 
@@ -51,17 +65,17 @@ Currently arcs only anchor on top of the array, so it doesn't play well with the
 
 ## List Commands
 
-### insert(string fromIndex, int value):
+### insert(int fromIndex, int value):
 ###### Precondition: Input is checked and command fails if _fromIndex_ is not a valid index in the list.
 Creates a new node with provided value with a link from the indexed node to the new node.
 ```
 mylist.insert 0 50
 ```
 
-### link(string fromIndex, string toIndex):
+### link(int fromIndex, int toIndex):
 ###### Precondition: Input is checked and command fails if either_fromIndex_ or _toIndex_ is not a valid index in the list.
 Creates a new link between indicated nodes.
 
-### cut(string fromIndex, string toIndex:
+### cut(int fromIndex, int toIndex:
 ###### Precondition: Input is checked and command fails if either_fromIndex_ or _toIndex_ is not a valid index in the list.
 Removes an existing link between indicated nodes.
