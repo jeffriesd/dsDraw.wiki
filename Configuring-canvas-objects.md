@@ -5,15 +5,18 @@ Configure parent objects:
 ```
 myarr123 fontFamily Purisa
 ```
+![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf1.gif)
 Configure child elements:
 ```
 myarr123[0] foreground #ff0
 ```
+![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf2.gif)
 Configure a range of child elements:
 ```
 myarr123[0:5] bg yellow
 myarry123[5:] bg red
 ```
+![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf4.gif)
 shorthand for configuring all children:
 ```
 myarr123[] = 55      // set value to 55
