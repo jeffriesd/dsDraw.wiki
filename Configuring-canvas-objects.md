@@ -16,6 +16,5 @@ myarry123[5:] bg red
 ```
 shorthand for configuring all children:
 ```
-myarr123[] value 55
-myarr123[] = 55       // equivalent
+myarr123[] = 55      // set value to 55
 ```
