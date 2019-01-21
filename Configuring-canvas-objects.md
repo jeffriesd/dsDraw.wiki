@@ -13,11 +13,12 @@ myarr123[0] foreground #ff0
 ![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf2.gif)
 Configure a range of child elements:
 ```
-myarr123[0:5] bg yellow
-myarry123[5:] bg red
+myarr123[0:5] bg red
+myarry123[5:] bg yellow
 ```
-![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf4.gif)
+![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf34.gif)
 shorthand for configuring all children:
 ```
 myarr123[] = 55      // set value to 55
 ```
+![gif cant be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/conf5.gif)
