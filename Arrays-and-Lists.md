@@ -1,8 +1,8 @@
 # Arrays
-Arrays are created using the _array_ keyword. They are represented as series of cells with indices and values. Their values can be floats or integers (mixed types is ok). Arrays can be extended or contracted, and their contents can be copied to other arrays.
+Arrays are created using the __array__ keyword. They are represented as series of cells with indices and values. Their values can be floats or integers (mixed types is ok). Arrays can be extended or contracted, and their contents can be copied to other arrays.
 
 # (Linked) Lists
-Linked lists are created using the _list_ keyword. Like arrays, lists consist of cells or nodes. List nodes also have indices which are assigned increasing numerically by default.
+Linked lists are created using the __list__ keyword. Like arrays, lists consist of cells or nodes. List nodes also have indices which are assigned increasing numerically by default.
 
 
 ## Configuration
