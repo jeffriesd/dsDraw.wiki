@@ -1,7 +1,5 @@
-__Editing__
-___
+## Editing
 
 
-__Data Structures__
-___
-[Arrays](https://github.com/danjeffries96/dsDraw/wiki)
+## Data Structures
+[__Arrays__](https://github.com/danjeffries96/dsDraw/wiki)
