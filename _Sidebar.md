@@ -1,5 +1,6 @@
-## Editing
-
-
+## Editing  
+### [Basic commands](https://github.com/danjeffries96/dsDraw/wiki/Basic-commands)
+### [Canvas tools](https://github.com/danjeffries96/dsDraw/wiki/Canvas-tools)
+### [Configuring canvas objects](https://github.com/danjeffries96/dsDraw/wiki/Configuring-canvas-objects)
 ## Data Structures
-[__Arrays__](https://github.com/danjeffries96/dsDraw/wiki)
+### [Arrays](https://github.com/danjeffries96/dsDraw/wiki/Arrays)
