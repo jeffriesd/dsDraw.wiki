@@ -1,3 +1,0 @@
-Commands
-* Arrays
-* LInked list
