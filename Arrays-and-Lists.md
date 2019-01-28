@@ -9,18 +9,20 @@ Linked lists are created using the __list__ keyword. Like arrays, lists consist 
 Settings for arrays/lists:  
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
-* **label:** show/hide label (on/off)  
+* **label:** change label of object
 * **ds/display:** change display style (cell/tower for arrray, square/circle for list)
 * **cs/cellSize:** change cell size (integer)
-* **ind:** index placement relative to cells (above/below)
+* **indp:** index placement relative to cells (above/below)
+* **ind:** hide/show indices of cells (on/off)
+* **val:** hide/show values of cells (on/off)
 
 Settings for cells:
 * **bg/background/fill:** set background color (any valid HTML color)
 * **=:** set value (float or integer)
-* **value/val:** show/hide values (on/off)
+* **value/val:** show/hide value (on/off)
 * **border:** border thickness (integer)
 * **fg:** set foreground (text) color (HTML color)
-* **ind:** show/hide indices (on/off)
+* **ind:** show/hide indice (on/off)
 
 ```
 myarr123 ind below    // draw array indices below the cells (better for tower display)
@@ -62,6 +64,11 @@ myarr123.arc 0 4
 ```
 Currently arcs only anchor on top of the array, so it doesn't play well with the tower display style.
 
+### sort():
+Sorts array using stable sort.
+```
+myarr123.sort
+```
 
 ## List Commands
 
