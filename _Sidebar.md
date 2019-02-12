@@ -5,4 +5,4 @@
 ## Data Structures
 ### [Arrays and Lists](https://github.com/danjeffries96/dsDraw/wiki/Arrays-and-Lists)
 ## Other Objects
-### [Flowcharts](https://github.com/danjeffries96/dsDraw/wiki/Non-data-structure-Canvas-Objects)
+### [Flowcharts and text](https://github.com/danjeffries96/dsDraw/wiki/Non-data-structure-Canvas-Objects)
