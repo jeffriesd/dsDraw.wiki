@@ -2,7 +2,7 @@
 ### Arrows
 Select the curved arrow tool and click and drag to create a new arrow.
 To change the curvature, click anywhere on the arrow so it becomes highlighted. 
-Drag the blue points to change the curvature. Click and drag either end of the arrow  
+Drag the blue points to change the curvature. Click and drag either end of the arrow
 to change its endpoints.
 
 ![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/arrow.gif)
@@ -20,8 +20,8 @@ by clicking and dragging from the bottom right corner.
 
 # Plain (no background) text boxes
 'Plain' text boxes are the same as flowchart text boxes, but they have no visible border or background. A dotted-outline of the border is shown in the editor for usability purposes,
-but only the text is recorded to the video product.
-![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/flowchart-para.gif)
+but only the text is recorded to the video product. Text boxes support the same alignments as flowchart boxes.
+![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/plain-text-box.gif)
 
 # Latex equations
 Vanilla Latex equations can also be rendered on the canvas (using the MathJax library under the Apache-2.0 license). To do so, create a new MathBox object and enter the equation latex without
