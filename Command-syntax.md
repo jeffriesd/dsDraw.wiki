@@ -1,5 +1,5 @@
 # Overview
-dsDraw provides a language specification and console environment for basic scripting. The language is dynamically typed and uses C-like expressions and control flow. Currently the only primitives are numbers, boolean literals (true/false), and string literals (any sequence of characters besides " or \n in double quotes), but list types and dictionary types will be added soon.
+dsDraw provides a language specification and console environment for basic scripting. The language is dynamically typed and uses C-like expressions and control flow. Currently the only primitives are numbers, boolean literals (`true/false`), and string literals (any sequence of characters besides " or \n in double quotes), but list types and dictionary types will be added soon.
 
 # Variables
 Variables (note: canvas object labels are variable names) are matched using the following 
@@ -26,8 +26,10 @@ The language supports C-like expressions using familiar operators (ranked from l
 
 Arithmetic expressions are a subset of boolean expressions in this language, so expressions like `(3 + 5*^(9-1)) || true` are valid.
 
+# Functions and methods
 Expressions can also consist of function calls, e.g. `delete(myArray)`, or method calls, e.g. 
 `myArray.sort()`. Function calls and method calls take 0 or more expressions as arguments.  
+Function/method calls can not currently be chained.
 
 At the bottom level, expression operands are either numbers, callables (function/method), 
 string literals, variables, or parenthesized expressions.
@@ -40,7 +42,7 @@ Statements are simply expressions or assignments where an assignment looks like:
 The control flow of the language should also be very familiar to most programmers. For loops
 use C-like syntax:
 ```
-for ([statement [, statement]] ; [condition] ; [statement [, statement]] ) {
+for ([statement [, statement]*] ; [condition] ; [statement [, statement]*] ) {
     [statement ;]*
 }
 ```
