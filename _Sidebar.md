@@ -5,3 +5,5 @@
 ### [Configuring canvas objects](https://github.com/danjeffries96/dsDraw/wiki/Configuring-canvas-objects)
 ## Data Structures
 ### [Arrays and Lists](https://github.com/danjeffries96/dsDraw/wiki/Arrays-and-Lists)
+## Other Objects
+### [Flowcharts](https://github.com/danjeffries96/dsDraw/wiki/Non-data-structure-Canvas-Objects)
