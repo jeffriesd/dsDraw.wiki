@@ -9,26 +9,24 @@ Linked lists are created using the __list__ keyword. Like arrays, lists consist 
 Settings for arrays/lists:  
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
-* **label:** change label of object
 * **ds/display:** change display style (cell/tower for arrray, square/circle for list)
 * **cs/cellSize:** change cell size (integer)
 * **indp:** index placement relative to cells (above/below)
-* **ind:** hide/show indices of cells (on/off)
-* **val:** hide/show values of cells (on/off)
+* **ind:** hide/show indices of cells (true/false)
+* **val:** hide/show values of cells (true/false)
 
 Settings for cells:
 * **bg/background/fill:** set background color (any valid HTML color)
 * **=:** set value (float or integer)
-* **value/val:** show/hide value (on/off)
+* **value/val:** show/hide value (true/false)
 * **border:** border thickness (integer)
 * **fg:** set foreground (text) color (HTML color)
-* **ind:** show/hide indice (on/off)
+* **ind:** show/hide indices (true/false)
 
 ```
-myarr123 ind below    // draw array indices below the cells (better for tower display)
-myarr123 ds tower     // set array display style to tower
-myarr123[0:5] = 2     // set cell values to 2 for cells [inclusive:exclusive]
-myarr123[] bg #f00    // set background to red for entire range of cells
+myarr123.ind = "below"    // draw array indices below the cells (better for tower display)
+myarr123.ds = "tower"     // set array display style to tower
+myarr123[:].bg #f00       // set background to red for entire range of cells
 ```
 
 ## Array Commands
@@ -38,7 +36,7 @@ myarr123[] bg #f00    // set background to red for entire range of cells
 Change array length to newLength. If newLength is smaller than current length, the array is truncated.
 Otherwise it is filled to newLength with random values.
 ```
-myarr123.resize 5
+myarr123.resize(5)
 ```
 
 ### copy(string destLabel, [int numCopy], [int srcIndex], [int destIndex]):
@@ -53,21 +51,21 @@ Copies the contents from this array to the array referred to by _destLabel_. Cop
 Swap cells at indices i and j. 
 Cell objects themselves are swapped, not just values, so colors and other cell-specific settings are retained.
 ```
-myarr123.swap 2 5
+myarr123.swap(2, 5)
 ```
 ### arc(int i, int j):
 ###### Precondition: Input is checked and command fails if either i or j is < 0 or >= array length.
 Draws an arc from cell i to cell j anchored at the top middle edge of each of these cells. The arc can be 
 removed by clicking on it and clicking the delete button or by executing the same command again.
 ```
-myarr123.arc 0 4
+myarr123.arc(0, 4)
 ```
 Currently arcs only anchor on top of the array, so it doesn't play well with the tower display style.
 
 ### sort():
 Sorts array using stable sort.
 ```
-myarr123.sort
+myarr123.sort()
 ```
 
 ## List Commands
@@ -76,7 +74,7 @@ myarr123.sort
 ###### Precondition: Input is checked and command fails if _fromIndex_ is not a valid index in the list.
 Creates a new node with provided value with a link from the indexed node to the new node.
 ```
-mylist.insert 0 50
+mylist.insert(0, 50)
 ```
 
 ### link(int fromIndex, int toIndex):
