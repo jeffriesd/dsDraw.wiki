@@ -59,8 +59,13 @@ Function/method calls can not currently be chained.
 Expression operands can be any of the following: numbers, callables (function/method), string literals, variables, lists, accessor expressions, properties, or parenthesized expressions.
 
 # Statements
-Statements are simply expressions or assignments where an assignment looks like:  
-`varName = expr`
+Statements are simply expressions or assignments, where an assignment has one of the following forms:
+```
+myVar = expr
+myVar.property = expr      
+myObj[0].property = expr     
+myList[0] = listValue        
+```
 
 # Control flow
 The control flow of the language should also be very familiar to most programmers. For loops
