@@ -44,12 +44,19 @@ myArray[:]     // returns list of all children
 ```
 Lists can be indexed in the same fashion.
 
+# Properties 
+Canvas objects have style properties that can be accessed with a "." operator. For instance,
+```
+myArray.cs     // returns cell size of array
+myArray[0].bg  // returns background color of array cell 0
+```
+
 # Functions and methods
 Expressions can also consist of function calls, e.g. `delete(myArray)`, or method calls, e.g. 
 `myArray.sort()`. Function calls and method calls take 0 or more expressions as arguments.  
 Function/method calls can not currently be chained.
 
-Expression operands can be any of the following: numbers, callables (function/method), string literals, variables, lists, accessor expressions, or parenthesized expressions.
+Expression operands can be any of the following: numbers, callables (function/method), string literals, variables, lists, accessor expressions, properties, or parenthesized expressions.
 
 # Statements
 Statements are simply expressions or assignments where an assignment looks like:  
