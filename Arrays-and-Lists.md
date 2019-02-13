@@ -1,6 +1,14 @@
 # Arrays
 Arrays are created using the __array__ keyword. They are represented as series of cells with indices and values. Their values can be floats or integers (mixed types is ok). Arrays can be extended or contracted, and their contents can be copied to other arrays.
 
+## Constructor
+### array(initializer, style)
+### array(initializer)
+### array()
+Arrays can be constructed with an initializer, which is either the string "random" or a literal array
+of integer values.
+It can also be constructed with a style dict object with property names as keys and the desired settings as values.
+
 # (Linked) Lists
 Linked lists are created using the __list__ keyword. Like arrays, lists consist of cells or nodes. List nodes also have indices which are assigned increasing numerically by default.
 
@@ -15,7 +23,7 @@ Settings for arrays/lists:
 * **ind:** hide/show indices of cells (true/false)
 * **val:** hide/show values of cells (true/false)
 
-Settings for cells:
+Settings for cells/nodes:
 * **bg/background/fill:** set background color (any valid HTML color)
 * **value:** set value (float or integer)
 * **showVal:** show/hide value (true/false)
@@ -29,7 +37,7 @@ myarr123.ds = "tower"     // set array display style to tower
 myarr123[:].bg #f00       // set background to red for entire range of cells
 ```
 
-## Array Commands
+## Array Methods
 
 ### resize(int newLength):
 ###### Precondition:  Input is checked and command fails if newLength < 1.
@@ -39,8 +47,8 @@ Otherwise it is filled to newLength with random values.
 myarr123.resize(5)
 ```
 
-### copy(string destLabel, [int numCopy], [int srcIndex], [int destIndex]):
-###### Precondition: Input is checked and command fails if _destLabel_ fails to reference an object or doesn't reference an array. Indices are also checked.
+### copy(Array1D destArr, [int numCopy], [int srcIndex], [int destIndex]):
+###### Precondition: Input is checked and command fails if _destArr_ is undefined or doesn't reference an array. Indices are also checked.
 
 ###### Defaults: _numCopy_: length of this array, _srcIndex_: 0, _destIndex_: 0
 
@@ -68,7 +76,7 @@ Sorts array using stable sort.
 myarr123.sort()
 ```
 
-## List Commands
+## List Methods
 
 ### insert(int fromIndex, int value):
 ###### Precondition: Input is checked and command fails if _fromIndex_ is not a valid index in the list.
