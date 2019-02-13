@@ -1,5 +1,5 @@
 # Overview
-dsDraw provides a language specification and console environment for basic scripting. The language is dynamically typed and uses C-like expressions and control flow. Currently the only primitives are numbers, boolean literals (`true/false`), and string literals (any sequence of characters besides " or \n in double quotes), but list types and dictionary types will be added soon.
+dsDraw provides a language specification and console environment for basic scripting. The language is dynamically typed and uses C-like expressions and control flow. Currently the only primitives are numbers, boolean literals (`true/false`), and string literals (any sequence of characters besides " or \n in double quotes). There is also a pseudo-primitive list type (arrays in dsDraw are canvas objects, whereas lists are  not). Dictionary types will be added soon.
 
 # Variables
 Variables (note: canvas object labels are variable names) are matched using the following 
@@ -26,6 +26,14 @@ The language supports C-like expressions using familiar operators (ranked from l
 
 Arithmetic expressions are a subset of boolean expressions in this language, so expressions like `(3 + 5*^(9-1)) || true` are valid.
 
+# Lists
+Lists are the non-canvas version of arrays; they cannot be drawn on the screen. They can hold heterogeneous elements. They can be accessed by index. The syntax is as follows:
+```
+list = [5, 6, 7, 8]    // list constructor
+list[0]                // prints '5'
+list[0] = 9            // list now = [9, 6, 7, 8]
+```
+
 # Accessors
 Elements of iterable data structures and lists can be accessed using the following syntax:
 ```
@@ -41,8 +49,7 @@ Expressions can also consist of function calls, e.g. `delete(myArray)`, or metho
 `myArray.sort()`. Function calls and method calls take 0 or more expressions as arguments.  
 Function/method calls can not currently be chained.
 
-At the bottom level, expression operands are either numbers, callables (function/method), 
-string literals, variables, or parenthesized expressions.
+Expression operands can be any of the following: numbers, callables (function/method), string literals, variables, lists, accessor expressions, or parenthesized expressions.
 
 # Statements
 Statements are simply expressions or assignments where an assignment looks like:  
