@@ -5,19 +5,18 @@ Arrays are created using the __array__ keyword. They are represented as series o
 ### array(initializer, style)
 ### array(initializer)
 ### array()
-Arrays can be constructed with an initializer, which is either the string "random" or a literal array
+Arrays can be constructed with an initializer, which is either the string "random" or a list
 of integer values.
 It can also be constructed with a style dict object with property names as keys and the desired settings as values.
 
-# (Linked) Lists
-Linked lists are created using the __list__ keyword. Like arrays, lists consist of cells or nodes. List nodes also have indices which are assigned increasing numerically by default.
-
+# Linked Lists
+Linked lists are created using the __linked__ keyword. Like arrays, linked lists consist of cells or nodes. Linked list nodes also have indices which are assigned increasing numerically by default.
 
 ## Configuration
-Settings for arrays/lists:  
+Settings for arrays/linked lists:  
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
-* **ds/display:** change display style (cell/tower for arrray, square/circle for list)
+* **ds/display:** change display style (cell/tower for arrray, square/circle for linked lists)
 * **cs/cellSize:** change cell size (integer)
 * **indp:** index placement relative to cells (above/below)
 * **ind:** hide/show indices of cells (true/false)
@@ -76,7 +75,7 @@ Sorts array using stable sort.
 myarr123.sort()
 ```
 
-## List Methods
+## Linked List Methods
 
 ### insert(int fromIndex, int value):
 ###### Precondition: Input is checked and command fails if _fromIndex_ is not a valid index in the list.
