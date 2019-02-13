@@ -27,14 +27,14 @@ The language supports C-like expressions using familiar operators (ranked from l
 Arithmetic expressions are a subset of boolean expressions in this language, so expressions like `(3 + 5*^(9-1)) || true` are valid.
 
 # Accessors
-Elements of iterable data structures can be accessed using the following syntax:
+Elements of iterable data structures and lists can be accessed using the following syntax:
 ```
 myArray[3]     // returns single child element
-myArray[1:3]   // returns literal array of child elements with keys 1 to 2
-myArray[:3]    // returns literal array with keys from the starting element to 2
-myArray[:]     // returns literal array of all children
+myArray[1:3]   // returns list of children with keys 1 to 2
+myArray[:3]    // returns list of children with keys from the starting element to 2
+myArray[:]     // returns list of all children
 ```
-Literal arrays can be indexed in the same fashion.
+Lists can be indexed in the same fashion.
 
 # Functions and methods
 Expressions can also consist of function calls, e.g. `delete(myArray)`, or method calls, e.g. 
