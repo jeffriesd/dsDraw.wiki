@@ -17,8 +17,8 @@ Settings for arrays/lists:
 
 Settings for cells:
 * **bg/background/fill:** set background color (any valid HTML color)
-* **=:** set value (float or integer)
-* **value/val:** show/hide value (true/false)
+* **value:** set value (float or integer)
+* **showVal:** show/hide value (true/false)
 * **border:** border thickness (integer)
 * **fg:** set foreground (text) color (HTML color)
 * **ind:** show/hide indices (true/false)
