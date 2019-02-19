@@ -35,14 +35,24 @@ list[0] = 9            // list now = [9, 6, 7, 8]
 ```
 
 # Accessors
-Elements of iterable data structures and lists can be accessed using the following syntax:
+Elements of lists can be accessed using the following syntax:
 ```
-myArray[3]     // returns single child element
-myArray[1:3]   // returns list of children with keys 1 to 2
-myArray[:3]    // returns list of children with keys from the starting element to 2
+l = [4, 5, 6, 7, 8]
+l[0]             // returns 4
+l[l.length - 1]  // returns 8
+l[3:]            // returns [7, 8]
+l[:2]            // returns [4, 5]
+l[:]             // returns [4, 5, 6 7, 8]
+l[1:][3]         // returns 8 (result of [5, 6, 7, 8][3])
+```
+Iterable data structures such as arrays and BSTs can also be accessed using this syntax:
+```
+myArray[3]     // returns single child object
+myArray[:3]    // returns list of child objects with indices [0, 1, 2]
 myArray[:]     // returns list of all children
+myBST[5:21]    // returns list of children with values between 5 (inclusive) and 21 (exclusive)
+myBST[5:21][0] // return first child in the range
 ```
-Lists can be indexed in the same fashion.
 
 # Properties 
 Canvas objects have style properties that can be accessed with a "." operator. For instance,
