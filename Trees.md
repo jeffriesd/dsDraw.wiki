@@ -30,7 +30,7 @@ Settings for nodes:
 
 ## BST Accessor
 BSTs support single element and range access just like arrays. BST nodes are selected by
-value (as opposed to index) so the `myBST[3:15]` selects nodes with values between 3 (inclusive) and 15 (exclusive).
+value (as opposed to index) so `myBST[3:15]` selects nodes with values between 3 (inclusive) and 15 (exclusive).
 
 ## BST Methods
 
