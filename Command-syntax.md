@@ -55,10 +55,15 @@ myBST[5:21][0] // return first child in the range
 ```
 
 # Properties 
-Canvas objects have style properties that can be accessed with a "." operator. For instance,
+Canvas objects have properties that can be accessed with a "." operator. For instance,
 ```
 myArray.cs     // returns cell size of array
 myArray[0].bg  // returns background color of array cell 0
+```
+Lists also have a single property: 'length'
+```
+lst = [1, 2, 3, 4]
+lst.length     // returns 4
 ```
 
 # Functions and methods
