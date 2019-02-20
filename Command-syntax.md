@@ -69,7 +69,6 @@ lst.length     // returns 4
 # Functions and methods
 Expressions can also consist of function calls, e.g. `delete(myArray)`, or method calls, e.g. 
 `myArray.sort()`. Function calls and method calls take 0 or more expressions as arguments.  
-Function/method calls can not currently be chained.
 
 Expression operands can be any of the following: numbers, callables (function/method), string literals, variables, lists, accessor expressions, properties, or parenthesized expressions.
 
