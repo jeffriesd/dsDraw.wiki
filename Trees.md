@@ -50,11 +50,21 @@ myBST.remove(3)
 Returns BSTNode object
 
 ### inorder()
-Returns a list of BST values in sorted order
+Returns a list of BSTNodes in sorted order
 
 ### preorder()
-Returns a list of BST values in preorder
+Returns a list of BSTNodes in preorder
 
 ### postorder()
-Returns a list of BST values in postorder
+Returns a list of BSTNodes in postorder
 
+## BSTNode Methods
+### pred()
+Returns predecessor (BSTNode or null)
+
+### succ()
+Returns successor (BSTNode or null)
+
+### value()
+###### Note: BSTNode 'value' is method and not property because it is not directly modifiable
+Returns value of BSTNode 
