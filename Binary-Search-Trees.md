@@ -14,18 +14,19 @@ BSTs can also be constructed with a style dict object with property names as key
 
 ## Configuration
 Settings for BSTs:
-* **ff/fontFamily:** set font family (HTML font family)  
-* **fs/fontSize/font:** set font size (integer)  
-* **cs/cellSize:** change cell size (integer)
+* **ff/fontFamily:** font family (HTML font family)  
+* **fs/fontSize/font:** font size (integer)  
+* **cs/cellSize:** cell size (integer)
 * **indp:** index placement relative to cells (above/below)
 * **ind:** hide/show indices of cells (true/false)
 * **val:** hide/show values of cells (true/false)
+* **hs:** horizontal (between siblings) separation parameter for rendering algorithm (integer)
+* **vs:** vertical (between levels) separation parameter for rendering algorithm (integer)
 
 Settings for nodes:
-* **bg/background/fill:** set background color (any valid HTML color)
-* **value:** set value (float or integer)
+* **bg/background/fill:** background color (HTML color)
 * **showVal:** show/hide value (true/false)
-* **fg:** set foreground (text) color (HTML color)
+* **fg:** foreground (text) color (HTML color)
 * **ind:** show/hide indices (true/false)
 
 ## BST Accessor
