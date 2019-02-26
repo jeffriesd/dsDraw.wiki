@@ -9,6 +9,15 @@ Arrays can be constructed with an initializer, which is either the string "rando
 of integer values.
 It can also be constructed with a style dict object with property names as keys and the desired settings as values.
 
+## Array Accessor
+Arrays support single element and range access just like lists. Array cells are selected by positional index.
+```
+myArr = array([5, 6, 7, 8])
+myArr[0]    // returns ArrayNode(5)
+myArr[1:3]  // returns [ArrayNode(6), ArrayNode(7), ArrayNode(8)]
+myArray[:]  // returns [ArrayNode(5), ArrayNode(6), ArrayNode(7), ArrayNode(8)]
+```
+
 # Linked Lists
 Linked lists are created using the __linked__ keyword. Like arrays, linked lists consist of cells or nodes. Linked list nodes also have indices which are assigned increasing numerically by default.
 
