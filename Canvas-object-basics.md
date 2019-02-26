@@ -2,7 +2,7 @@
 All of the drawing in the application is done using an HTML5 `<canvas>` element. However, the canvas does not maintain
 any state beyond the pixels that are drawn to it, so each object that gets drawn to the canvas must maintain its own state and be responsible for drawing itself to the canvas. The CanvasState (singleton) class wraps the `<canvas>` element, maintains an ordered list (later entries drawn on top of previous entries) of canvas objects, and implements the repaint method by calling draw() on each canvas object in the list. For more details see the technical documentation.
 
-Everything the user can create, from text boxes to Latex equations to graphs, is a canvas object. This classification is broken into two subclasses: parent objects and child objects. Only parent objects are tracked by the CanvasState class, as parent objects are responsible for calling draw() on their children. Right now there is only one level in this hierarchy, and it is unlikely that this will change.
+Everything the user can create, from text boxes to Latex equations to graphs, is a canvas object. This classification is broken into two subclasses: parent objects and child objects. Only parent objects are tracked by the CanvasState class, as parent objects are responsible for calling draw() on their children. 
 
 # How objects get created
 Parent objects are created with constructors and have 'labels' which correspond to variable mappings in the console environment. Parent objects can be created with click and drag or by invoking a command in the console. For example:
