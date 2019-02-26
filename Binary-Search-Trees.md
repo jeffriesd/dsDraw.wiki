@@ -2,15 +2,22 @@
 Binary search trees (BSTs) are created using the __bst__ keyword. BSTs maintain the search
 tree property, meaning the values in a left subtree are always less than or equal to the root,
 and the values in a right subtree are always strictly greater than the root. Currently BSTs only
-support numeric values.
+support numeric values.  
+
+BST nodes are assigned unique indices upon insertion since values may not be unique. Their indices are only used
+to uniquely identify the node objects for easy reference in programs (indices have no relation to value, position, etc.)
 
 ## Constructor
 ### bst(initializer, style)
 ### bst(initializer)
 ### bst()
 BSTs can be constructed with an initializer, which is either the string "random", "complete" or a list
-of integer values. Elements from the initializer are inserted in the order in which they appear.
-BSTs can also be constructed with a style dict object with property names as keys and the desired settings as values.
+of numeric values. Default size is 15 nodes. Elements from the initializer are inserted in the order in which they appear. BSTs can also be constructed with a style dict object with property names as keys and the desired settings as values.
+```
+smallBST = bst([5])      // bst with default style and 1 node whose value is 5
+defaultBST = bst()       // bst with default style and 15 random-valued nodes
+bigBST = bst([randn()] * size)  // create bsts of arbitrary size 
+```
 
 ## Configuration
 Settings for BSTs:
@@ -31,7 +38,8 @@ Settings for nodes:
 
 ## BST Accessor
 BSTs support single element and range access just like arrays. BST nodes are selected by
-value (as opposed to index) so `myBST[3:15]` selects nodes with values between 3 (inclusive) and 15 (exclusive).
+index so `myBST[3:15]` selects nodes with indices between 3 (inclusive) and 15 (exclusive).
+Note this is not selection by value (see BST range() method).
 
 ## BST Methods
 
@@ -58,6 +66,12 @@ Returns a list of BSTNodes in preorder
 
 ### postorder()
 Returns a list of BSTNodes in postorder
+
+### range(Number low, Number high)
+Return a list of BSTNodes with values from low (inclusisve) to high (exclusive)
+
+### root()
+Return root BSTNode or null
 
 ## BSTNode Methods
 ### pred()
