@@ -91,3 +91,6 @@ Creates a new link between indicated nodes.
 ### cut(int fromIndex, int toIndex):
 ###### Precondition: Input is checked and command fails if either _fromIndex_ or _toIndex_ is not a valid index in the list.
 Removes an existing link between indicated nodes.
+
+### remove(int index)
+Remove a node and any arcs connected to it.
