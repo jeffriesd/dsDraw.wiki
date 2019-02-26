@@ -85,9 +85,9 @@ mylist.insert(0, 50)
 ```
 
 ### link(int fromIndex, int toIndex):
-###### Precondition: Input is checked and command fails if either_fromIndex_ or _toIndex_ is not a valid index in the list.
+###### Precondition: Input is checked and command fails if either _fromIndex_ or _toIndex_ is not a valid index in the list.
 Creates a new link between indicated nodes.
 
 ### cut(int fromIndex, int toIndex:
-###### Precondition: Input is checked and command fails if either_fromIndex_ or _toIndex_ is not a valid index in the list.
+###### Precondition: Input is checked and command fails if either _fromIndex_ or _toIndex_ is not a valid index in the list.
 Removes an existing link between indicated nodes.
