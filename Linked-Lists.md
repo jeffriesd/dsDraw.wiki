@@ -20,7 +20,7 @@ ll[:]     // return list of all nodes
 Properties for linked lists:
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
-* **ds/display:** change display style (cell/tower for arrray, square/circle for linked lists)
+* **ds/display:** change display style (square/circle)
 * **cs/cellSize:** change cell size (integer)
 * **indp:** index placement relative to cells (above/below)
 * **ind:** hide/show indices of cells (true/false)
