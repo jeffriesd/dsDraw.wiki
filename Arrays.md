@@ -1,4 +1,3 @@
-# Arrays
 Arrays are created using the __array__ keyword. They are represented as series of cells with indices and values. Their values can be floats or integers (mixed types is ok). Arrays can be extended or contracted, and their contents can be copied to other arrays.
 
 ## Constructor
@@ -6,9 +5,13 @@ Arrays are created using the __array__ keyword. They are represented as series o
 ### array(initializer)
 ### array()
 Arrays can be constructed with an initializer, which is either the string "random" or a list
-of integer values.
+of numeric values. Default array size is 8.
 It can also be constructed with a style dict object with property names as keys and the desired settings as values.
-
+```
+smallArr = array([5])      // array with default style and 1 cell whose value is 5
+defaultArr = array()       // array with default style and 8 random-valued cells
+bigArr = array([randn()] * size)  // create arrays of arbitrary size 
+```
 ## Array Accessor
 Arrays support single element and range access just like lists. Array cells are selected by positional index.
 ```
@@ -18,11 +21,8 @@ myArr[1:3]  // returns [ArrayNode(6), ArrayNode(7), ArrayNode(8)]
 myArray[:]  // returns [ArrayNode(5), ArrayNode(6), ArrayNode(7), ArrayNode(8)]
 ```
 
-# Linked Lists
-Linked lists are created using the __linked__ keyword. Like arrays, linked lists consist of cells or nodes. Linked list nodes also have indices which are assigned increasing numerically by default.
-
 ## Configuration
-Settings for arrays/linked lists:  
+Properties for arrays:
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
 * **ds/display:** change display style (cell/tower for arrray, square/circle for linked lists)
@@ -31,7 +31,7 @@ Settings for arrays/linked lists:
 * **ind:** hide/show indices of cells (true/false)
 * **val:** hide/show values of cells (true/false)
 
-Settings for cells/nodes:
+Properties for cells:
 * **bg/background/fill:** set background color (any valid HTML color)
 * **value:** set value (float or integer)
 * **showVal:** show/hide value (true/false)
@@ -84,22 +84,3 @@ Sorts array using stable sort.
 myarr123.sort()
 ```
 
-## Linked List Methods
-
-### insert(int fromIndex, int value):
-###### Precondition: Input is checked and command fails if _fromIndex_ is not a valid index in the list.
-Creates a new node with provided value with a link from the indexed node to the new node.
-```
-mylist.insert(0, 50)
-```
-
-### link(int fromIndex, int toIndex):
-###### Precondition: Input is checked and command fails if either _fromIndex_ or _toIndex_ is not a valid index in the list.
-Creates a new link between indicated nodes.
-
-### cut(int fromIndex, int toIndex):
-###### Precondition: Input is checked and command fails if either _fromIndex_ or _toIndex_ is not a valid index in the list.
-Removes an existing link between indicated nodes.
-
-### remove(int index)
-Remove a node and any arcs connected to it.
