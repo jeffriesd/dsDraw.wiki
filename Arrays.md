@@ -25,7 +25,7 @@ myArray[:]  // returns [ArrayNode(5), ArrayNode(6), ArrayNode(7), ArrayNode(8)]
 Properties for arrays:
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
-* **ds/display:** change display style (cell/tower for arrray, square/circle for linked lists)
+* **ds/display:** change display style (cell/tower)
 * **cs/cellSize:** change cell size (integer)
 * **indp:** index placement relative to cells (above/below)
 * **ind:** hide/show indices of cells (true/false)
