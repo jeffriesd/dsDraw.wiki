@@ -1,7 +1,23 @@
 Linked lists are created using the __linked__ keyword. Linked lists consist of nodes with values and arcs between them. Linked list nodes also have indices which are assigned when new nodes are inserted.
 
+## Constructor
+### linked(initializer, style)
+### linked(initializer)
+### linked()
+Linked lists can be constructed with an initializer, which is either the string "random" or a list
+of numeric values. These constructors all result in a linear list (no bifurcations or loops), but the user can add any arcs they want. Default linked list size is 4.
+It can also be constructed with a style dict object with property names as keys and the desired settings as values.
+
+## Linked List Accessor
+Linked lists support single element and range access like arrays, except that the linked lists indices aren't positional. The indices are assigned when nodes are created and act only as unique identifiers.
+```
+ll[0]     // return LinkedListNode with index 0
+ll[3:5]   // return list of nodes with indices [3, 5)
+ll[:]     // return list of all nodes
+```
+
 ## Configuration
-Settings for arrays/linked lists:  
+Properties for linked lists:
 * **ff/fontFamily:** set font family (HTML font family)  
 * **fs/fontSize/font:** set font size (integer)  
 * **ds/display:** change display style (cell/tower for arrray, square/circle for linked lists)
