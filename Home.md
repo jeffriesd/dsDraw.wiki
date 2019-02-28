@@ -8,6 +8,6 @@ __delete(objName)__ - remove an object with label objName from the canvas
 __rand()__ - returns a floating point number from 0 (inclusive) to 1 (exclusive)  
 __randn(lo, hi)__ - returns an integer from lo (inclusive) to hi (exclusive)  
 __randn(hi)__ - returns an integer from 0 (inclusive) to hi (exclusive)  
-__randn()__ - returns an integer frm 0 (inclusive) to 100 (exclusive)  
+__randn()__ - returns an integer from 0 (inclusive) to 100 (exclusive)  
 
 The remaining functions are canvas object constructors and methods. 
