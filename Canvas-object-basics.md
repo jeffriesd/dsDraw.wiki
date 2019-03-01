@@ -7,7 +7,8 @@ Everything the user can create, from text boxes to Latex equations to graphs, is
 # How objects get created
 Parent objects are created with constructors and have 'labels' which correspond to variable mappings in the console environment. Parent objects can be created with click and drag or by invoking a command in the console. For example:
 ```
-myArray = array()
+myArray = array()     // create new array with label 'myArray'
+array()               // create new array with automatically assigned label
 ```
 Invoking the array constructor creates a new array object, registers it with the canvas, and creates array-node (child) objects.
 
