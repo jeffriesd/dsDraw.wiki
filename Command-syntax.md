@@ -32,6 +32,8 @@ Lists are the non-canvas version of arrays; they cannot be drawn on the screen. 
 list = [5, 6, 7, 8]    // list constructor
 list[0]                // prints '5'
 list[0] = 9            // list now = [9, 6, 7, 8]
+list = [1, 2] * 3      // lists can be expanded using * (returns [1, 2, 1, 2, 1, 2] )
+list = [1, 2] + [3, 4] // lists can be concatenated using + (returns [1, 2, 3, 4])
 ```
 
 # Accessors
