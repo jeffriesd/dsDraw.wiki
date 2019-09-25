@@ -14,7 +14,7 @@ The remaining functions are canvas object constructors and methods.
 
 ## Editor hotkeys:
 * __T__ - open terminal
-* __Esc__ - closeose terminal
+* __Esc__ - close terminal
 * __R__ - start recording
 * __P__ - pause/play
 * __Ctrl + Z__ - undo command
