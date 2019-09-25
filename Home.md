@@ -11,3 +11,12 @@ __randn(hi)__ - returns an integer from 0 (inclusive) to hi (exclusive)
 __randn()__ - returns an integer from 0 (inclusive) to 100 (exclusive)  
 
 The remaining functions are canvas object constructors and methods. 
+
+Editor hotkeys:
+* T - open terminal
+* Esc - closeose terminal
+* R - start recording
+* P - pause/play
+* Ctrl + Z - undo command
+* Ctrl + Y - redo command
+* Ctrl + Alt + y -  redo command but fast-forwarding animation
