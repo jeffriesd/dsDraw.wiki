@@ -64,7 +64,7 @@ must be a dictionary with the following restrictions:
   - startTime and endTime are numbers and startTime < endTime
 - possible keys: startPos, endPos, ctrl1, ctrl2, startTime, endTime
   - ctrl1 and ctrl2 are { x : _, y : _ } dicts like startPos and endPos. 
-    they specify the control points of a [bezier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve)
+    they specify the control points of a bezier curve
   - if either control point is left unspecified, it will default to the midpoint 
     of startPos and endPos
 ```
