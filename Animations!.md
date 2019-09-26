@@ -1,9 +1,13 @@
 # Animations in dsDraw
 dsDraw supports timed drawings and animations in a synchronous way. Animations can be created by the user via the wait() command. 
 
-## wait(ms) 
-The wait command takes a numeric argument that specifies a number of seconds to halt program execution. This is useful for creating simple animations. For example to show the breadth first search of a graph, one could define a function that colors all unvisited nodes in the queue and then pauses before the next iteration. This would allow the user to see the algorithm work over time. 
+## wait
+```
+wait(ms) where ms is a number of millseconds
+```
+The wait command causes program execution to halt for a moment. This is useful for creating simple animations. For example to show the breadth first search of a graph, one could define a function that colors all unvisited nodes in the queue and then pauses before the next iteration. This would allow the user to see the algorithm work over time. 
 
+The canvas is locked for the duration of a wait command.
 ```
 define bfsAnimation(graph, n) {
   visited = [false] * n;
@@ -31,15 +35,49 @@ the canvas is redrawn at the end of every loop or function, but some animations 
 # Atomic animation commands
 
 ## move
+```
+
+```
 
 
 # Macro animation commands
 
-## animate
-Path is always a bezier curve but if control points are unspecified they are set to the midpoint.
+## interpolate
+```
+interpolate(pathDict, [ms]) 
 
-animate(
+The ms argument is an optional numeric argument for number of milliseconds per frame.
+The default value for ms is 100 and the minimum is 20. 
+
+The pathDict argument is a dictionary of the following form:
+{
   obj1 : { startPos : { x : 100, y : 200 } , endPos: { x : 200, y: 300 }, startTime : 0, endTime : 3 }, 
   obj2 : { ... },
   ...,
-)
+}
+
+They keys must be labels of canvas objects and the entry for each object 
+must be a dictionary with the following restrictions:
+- required keys: endPos, endTime (startPos and startTime can be inferred as the objects 
+  prior position and 0, respectively)
+  - startPos and endPos are dictionaries with the form { x : _ , y : _ } with numeric entries
+  - startTime and endTime are numbers and startTime < endTime
+- possible keys: startPos, endPos, ctrl1, ctrl2, startTime, endTime
+  - ctrl1 and ctrl2 are { x : _, y : _ } dicts like startPos and endPos. 
+    they specify the control points of a [bezier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve)
+  - if either control point is left unspecified, it will default to the midpoint 
+    of startPos and endPos
+```
+The interpolate command takes takes a dictionary with canvas object labels as keys and 
+point data dictionaries as values. Each entry describes a starting time and end time
+(with 0s = the start of this animation) as well as a bezier curve describing the path.
+The number of frames can be changed by changing the number of milliseconds per frame. 
+
+The canvas is locked for the duration of an interpolate command.
+```
+
+interpolate({
+  obj1 : { startPos : { x : 100, y : 200 } , endPos: { x : 200, y: 300 }, startTime : 0, endTime : 3 }, 
+  obj2 : { ... },
+  ...
+})
