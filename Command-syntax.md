@@ -34,12 +34,13 @@ mybst = bst() // despite being assigned to a variable 'mybst', the bst's label i
 ```
 
 ## Get canvas object by label 
-To access a canvas object by its label, the `$` operator is used.
+To access a canvas object by its label, the `$` operator is used. 
 
 ```
 array()      // assigned label 'a'
 $a.sort()
 ```
+If no such canvas object exists, `null` is returned.
 
 Note the exact label must be used; a string variable with the label as its value will not work:
 
