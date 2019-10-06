@@ -4,7 +4,7 @@ Graphs come in two varieties: directed, and undirected. These are specified by t
 Graph nodes are assigned unique indices upon insertion since values may not be unique. Their indices are only used
 to uniquely identify the node objects for easy reference in programs (indices have no relation to value, position, etc.)
 
-[graph](http://github.com/danjeffries96/dsDraw/wiki/images/graph.png)
+![graph](http://github.com/danjeffries96/dsDraw/wiki/images/graph.png)
 
 ## Constructor
 ### ugraph(initializer, style)
