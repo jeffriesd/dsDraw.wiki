@@ -36,11 +36,6 @@ Settings for nodes:
 * **fg:** foreground (text) color (HTML color)
 * **ind:** show/hide indices (true/false)
 
-## BST Accessor
-BSTs support single element and range access just like arrays. BST nodes are selected by
-index so `myBST[3:15]` selects nodes with indices between 3 (inclusive) and 15 (exclusive).
-Note this is not selection by value (see BST range() method).
-
 ## BST Methods
 
 ### insert(Number value)
@@ -70,6 +65,12 @@ Returns a list of BSTNodes in postorder
 ### range(Number low, Number high)
 Return a list of BSTNodes with values from low (inclusisve) to high (exclusive)
 
+### min()  
+Returns the BSTNode with minimum value.
+
+### max()  
+Returns the BSTNode with maximum value.
+
 ### root()
 Return root BSTNode or null
 
@@ -83,3 +84,15 @@ Returns successor (BSTNode or null)
 ### value()
 ###### Note: BSTNode 'value' is method and not property because it is not directly modifiable
 Returns value of BSTNode 
+
+### left()  
+Returns left child (BSTNode or null)
+
+### right()  
+Returns right child (BSTNode or null)
+
+### parent()  
+Returns parent node (BSTNode or null)
+
+### rotate()
+Performs a rotation with parent node 
