@@ -1,5 +1,7 @@
 Linked lists are created using the __linked__ keyword. Linked lists consist of nodes with values and arcs between them. Linked list nodes also have indices which are assigned when new nodes are inserted.
 
+![list](https://github.com/danjeffries96/dsDraw/blob/master/wiki/images/linked.png)
+
 ## Constructor
 ### linked(initializer, style)
 ### linked(initializer)
