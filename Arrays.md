@@ -1,5 +1,7 @@
 Arrays are created using the __array__ keyword. They are represented as series of cells with indices and values. Their values can be floats or integers (mixed types is ok). Arrays can be extended or contracted, and their contents can be copied to other arrays.
 
+![array](https://github.com/danjeffries96/dsDraw/blob/master/wiki/images/array.png)
+
 ## Constructor
 ### array(initializer, style)
 ### array(initializer)
