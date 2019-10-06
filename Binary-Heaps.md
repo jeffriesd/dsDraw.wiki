@@ -6,6 +6,8 @@ meaning the value of a node is always less than or equal to the values of its ch
 Currently binary heaps only
 support numeric values.
 
+![heap](https://github.com/danjeffries96/dsDraw/blob/master/wiki/images/heap.png)
+
 ## Constructor
 ### bheap(initializer, style)
 ### bheap(initializer)
