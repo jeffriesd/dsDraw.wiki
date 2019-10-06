@@ -69,14 +69,6 @@ Cell objects themselves are swapped, not just values, so colors and other cell-s
 ```
 myarr123.swap(2, 5)
 ```
-### arc(int i, int j):
-###### Precondition: Input is checked and command fails if either i or j is < 0 or >= array length.
-Draws an arc from cell i to cell j anchored at the top middle edge of each of these cells. The arc can be 
-removed by clicking on it and clicking the delete button or by executing the same command again.
-```
-myarr123.arc(0, 4)
-```
-Currently arcs only anchor on top of the array, so it doesn't play well with the tower display style.
 
 ### sort():
 Sorts array using stable sort.
