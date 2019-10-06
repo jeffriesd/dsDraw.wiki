@@ -1,8 +1,10 @@
 ## Editing  
 ### [Creating a new clip](https://github.com/danjeffries96/dsDraw/wiki/Creating-a-new-clip)
 ### [Canvas object basics](https://github.com/danjeffries96/dsDraw/wiki/Canvas-object-basics)
-### [Command syntax](https://github.com/danjeffries96/dsDraw/wiki/Command-syntax)
 ### [Animations!](https://github.com/danjeffries96/dsDraw/wiki/Animations!)
+## dsDraw language
+### [Command syntax](https://github.com/danjeffries96/dsDraw/wiki/Command-syntax)
+### [Builtin functions](https://github.com/danjeffries96/dsDraw/wiki/Builtin-functions)
 ## Data Structures
 ### [Arrays](https://github.com/danjeffries96/dsDraw/wiki/Arrays)
 ### [Linked Lists](https://github.com/danjeffries96/dsDraw/wiki/Linked-Lists)
