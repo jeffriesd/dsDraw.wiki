@@ -31,9 +31,6 @@ Settings for nodes:
 * **fg:** foreground (text) color (HTML color)
 * **ind:** show/hide indices (true/false)
 
-## Binary heap Accessor
-Binary heaps support single element and range access just like arrays/BSTs. Heap nodes are selected by
-value (as opposed to index) so `myHeap[3:15]` selects nodes with values between 3 (inclusive) and 15 (exclusive).
 
 ## Binary Heap Methods
 
@@ -52,8 +49,8 @@ min = myHeap.pop()
 ### find(Number value)
 Returns BinaryHeapNode object with provided value or null if no such node exists.
 
-### decr(BinaryHeapNode node, Number newKey)
-Decrease key of provided BinaryHeapNode and perform sift up/down to restore heap property.
+### decr(Number index, Number newKey)
+Decrease key of node with provided index and perform sift up/down to restore heap property.
 
 ## BinaryHeapNode Methods
 
