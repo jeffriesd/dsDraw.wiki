@@ -7,6 +7,8 @@ support numeric values.
 BST nodes are assigned unique indices upon insertion since values may not be unique. Their indices are only used
 to uniquely identify the node objects for easy reference in programs (indices have no relation to value, position, etc.)
 
+![bst](https://github.com/danjeffries96/dsDraw/blob/master/wiki/images/bst.png)
+
 ## Constructor
 ### bst(initializer, style)
 ### bst(initializer)
