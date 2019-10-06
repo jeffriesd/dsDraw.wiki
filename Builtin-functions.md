@@ -10,5 +10,7 @@
 * `show(obj)` - make canvas object `obj` visible
 * `hide(obj)` - make canvas object `obj` invisible
 
+For canvas object commands and methods, see the individual pages listed under __Data Structures__.
+
 For other commands see [the animation command page](https://github.com/danjeffries96/dsDraw/wiki/Animations!/)
 
