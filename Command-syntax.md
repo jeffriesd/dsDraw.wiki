@@ -63,6 +63,11 @@ s = "myArray"
 $(s, a_1)       // sets array object's label to "myArray"
 ``` 
 
+A more convenient syntax is also allowed:
+
+```
+$a = array()   // sets array's label to 'a'
+```
 
 # Arithmetic and Boolean Expressions
 The language supports C-like expressions using familiar operators (ranked from lowest precedence to highest)  
