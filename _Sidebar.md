@@ -10,5 +10,6 @@
 ### [Linked Lists](https://github.com/danjeffries96/dsDraw/wiki/Linked-Lists)
 ### [Binary Search Trees](https://github.com/danjeffries96/dsDraw/wiki/Binary-Search-Trees)
 ### [Binary Heaps](https://github.com/danjeffries96/dsDraw/wiki/Binary-Heaps)
+### [Graphs](https://github.com/danjeffries96/dsDraw/wiki/Graphs)
 ## Other Objects
 ### [Flowcharts and text](https://github.com/danjeffries96/dsDraw/wiki/Non-data-structure-Canvas-Objects)
