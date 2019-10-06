@@ -3,7 +3,7 @@
 ### [Canvas object basics](https://github.com/danjeffries96/dsDraw/wiki/Canvas-object-basics)
 ### [Animations!](https://github.com/danjeffries96/dsDraw/wiki/Animations!)
 ## dsDraw language
-### [Command syntax](https://github.com/danjeffries96/dsDraw/wiki/Command-syntax)
+### [Overview](https://github.com/danjeffries96/dsDraw/wiki/Command-syntax)
 ### [Builtin functions](https://github.com/danjeffries96/dsDraw/wiki/Builtin-functions)
 ## Data Structures
 ### [Arrays](https://github.com/danjeffries96/dsDraw/wiki/Arrays)
