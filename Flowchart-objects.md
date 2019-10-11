@@ -7,6 +7,22 @@ to change its endpoints.
 
 ![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/arrow.gif)
 
+Arrows can also be created with the `arrow` command:
+
+```
+arrow(CanvasObj from, CanvasObj to)
+- creates a new CurvedArrow object anchored between from and to. 
+- from and to must be canvas objects or null (no anchor at that endpoint) 
+```
+For example:
+```
+arrow();      // creates an arrow with no anchors
+
+$a = array(); 
+arrow($a[0], $a[5]);    // creates an arrow anchored between array cells
+arrow($a[0], null);     // creates an arrow that is only anchored at its starting point
+```
+
 ### Flowchart boxes
 There are five types of flowchart boxes currently: rectangle, rounded rectangle,
 diamond, parallelogram, and connector (circle). 
