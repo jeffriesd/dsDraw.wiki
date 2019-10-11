@@ -56,3 +56,9 @@ but only the text is recorded to the video product. Text boxes support the same 
 Vanilla Latex equations can also be rendered on the canvas (using the MathJax library under the Apache-2.0 license). To do so, create a new MathBox object and enter the equation latex without
 as it would appear between '$' symbols in a latex document. The rendered image automatically fills the space of the MathBox object and is resizable.
 ![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/math.gif)
+
+# Images 
+Images are currently supported through URL only. This may not work for all sources due to Cross-Site-Origin policy. Image upload is coming in the future. 
+Currently ImageBox only has a single property: url. 
+
+![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/wiki/images/imagebox.gif)
