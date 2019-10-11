@@ -1,7 +1,5 @@
 # Overview
 
-![oops](https://github.com/danjeffries96/dsDraw/blob/master/tutorial/tutorial.mp4)
-
 > NOTE: dsDraw is most compatible with Firefox
 
 To create content with dsDraw, the user will enter commands to draw data structures and other canvas objects (e.g. text boxes, equations) on the canvas. There is an interactive console running a basic REPL (read-evaluate-print-loop) that parses and evaluates code from the user. 
