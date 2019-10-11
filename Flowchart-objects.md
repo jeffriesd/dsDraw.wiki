@@ -1,4 +1,17 @@
 # Flowchart tools
+
+## Flowchart box commands: 
+```
+rectbox()   // rectangle
+roundox()   // rounded rectangle
+dbox()      // diamond
+pbox()      // parallelogram 
+conn()      // connector
+text()      // textbox
+math()      // latex 
+image()     // image (must provide url)
+```
+
 ### Arrows
 Select the curved arrow tool and click and drag to create a new arrow.
 To change the curvature, click anywhere on the arrow so it becomes highlighted. 
@@ -43,16 +56,3 @@ but only the text is recorded to the video product. Text boxes support the same 
 Vanilla Latex equations can also be rendered on the canvas (using the MathJax library under the Apache-2.0 license). To do so, create a new MathBox object and enter the equation latex without
 as it would appear between '$' symbols in a latex document. The rendered image automatically fills the space of the MathBox object and is resizable.
 ![gif cannot be loaded](https://github.com/danjeffries96/dsDraw/blob/master/docs/screenshots/math.gif)
-
-
-## Flowchart box commands: 
-```
-rectbox()   // rectangle
-roundox()   // rounded rectangle
-dbox()      // diamond
-pbox()      // parallelogram 
-conn()      // connector
-text()      // textbox
-math()      // latex 
-image()     // image (must provide url)
-```
