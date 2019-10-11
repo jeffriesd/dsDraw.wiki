@@ -12,4 +12,4 @@
 ### [Binary Heaps](https://github.com/danjeffries96/dsDraw/wiki/Binary-Heaps)
 ### [Graphs](https://github.com/danjeffries96/dsDraw/wiki/Graphs)
 ## Other Objects
-### [Flowcharts and text](https://github.com/danjeffries96/dsDraw/wiki/Non-data-structure-Canvas-Objects)
+### [Flowcharts and text](https://github.com/danjeffries96/dsDraw/wiki/Flowchart-objects)
