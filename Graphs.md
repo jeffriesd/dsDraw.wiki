@@ -10,6 +10,9 @@ to uniquely identify the node objects for easy reference in programs (indices ha
 ### ugraph(initializer, style)
 ### ugraph(initializer)
 ### ugraph()
+### digraph(initializer, style)
+### digraph(initializer)
+### digraph()
 Graphs can be constructed with an adjacency list, which must be a dictionary with the node values as keys and lists of neighboring node values as (dictionary) values. Default initializer is a complete graph with 15 nodes. 
 ```
 triangle = ugraph({1 : [2], 2: [3], 3: [1] })
