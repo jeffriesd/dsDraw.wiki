@@ -176,7 +176,7 @@ Expressions can also consist of function calls, e.g. `delete(myArray)`, or metho
 Expression operands can be any of the following: numbers, callables (function/method), string literals, variables, lists, accessor expressions, properties, or parenthesized expressions.
 
 # Function definition
-Users can define their own functions using the `define` keyword. Functions can call other functions (including themselves), and a separate namespace is used for level of nested call. The language is dynamically scoped with respect to nested function calls, so if a variable is undefined in the current context, the interpreter will look in the calling environment. Function names are unique and cannot be reassigned except by first undoing the function definition command (with `ctrl-Z` or by rewinding). 
+Users can define their own functions using the `define` keyword. Functions can call other functions (including themselves), and a separate namespace is used for level of nested call. The language is dynamically scoped with respect to nested function calls, so if a variable is undefined in the current context, the interpreter will look in the calling environment. Function names are unique and cannot be reassigned except by first undoing the function definition command (with `ctrl-Z` or by rewinding). Functions are also first class so they can be passed to or returned from other functions. 
 
 
 Example: fibonacci function
