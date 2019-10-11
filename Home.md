@@ -12,6 +12,6 @@ dsDraw uses a (currently unnamed) basic C-like language with familiar syntax for
 * __Ctrl + Y__ - redo command
 * __Ctrl + Alt + Y__ -  redo command but fast-forwarding animation
 
-* Ctrl + Drag - move selection
-* Alt + Drag - clone selection
-* Shift + Drag - enforces mouse path to follow X or Y axis (good for moving an object perfectly horizontally/vertically)
+* __Ctrl + Drag__ - move selection
+* __Alt + Drag__ - clone selection
+* __Shift + Drag__ - enforces mouse path to follow X or Y axis (good for moving an object perfectly horizontally/vertically)
