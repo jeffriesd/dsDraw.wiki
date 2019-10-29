@@ -1,4 +1,3 @@
-# Binary Heaps
 Binary heaps are created using the __bheap__ keyword. They are stored as arrays but represented
 as binary trees. Binary heaps maintain the (min) heap property, 
 meaning the value of a node is always less than or equal to the values of its child nodes.
