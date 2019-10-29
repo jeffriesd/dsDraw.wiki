@@ -3,7 +3,7 @@
 ## Flowchart box commands: 
 ```
 rectbox()   // rectangle
-roundox()   // rounded rectangle
+roundbox()   // rounded rectangle
 dbox()      // diamond
 pbox()      // parallelogram 
 conn()      // connector
@@ -11,6 +11,23 @@ text()      // textbox
 math()      // latex 
 image()     // image (must provide url)
 ```
+
+Flowchart objects `rectbox`, `roundbox`, `dbox`, `pbox`, `conn` have the following properties:
+* fontFamily  
+* fontSize   
+* verticalAlign  
+* horizontalAlign  
+* fill   
+* fg  
+
+`text` and `math` objects have the following properties:  
+* fontFamily  
+* fontSize   
+* verticalAlign  
+* horizontalAlign  
+
+while `image` has only a single property: 
+* url 
 
 ### Arrows
 Select the curved arrow tool and click and drag to create a new arrow.
