@@ -1,4 +1,3 @@
-# Graphs 
 Graphs come in two varieties: directed, and undirected. These are specified by the `digraph` and `ugraph` keywords, respectively. Graphs support at most one edge between two nodes and are drawn using a physics simulation. The simulation requires a bounding box, which is displayed when the graph is selected. The drawing properties of the bounding box can be changed. Both types of graphs support the same properties and methods. Their initializer object is an adjacency list. 
 
 Graph nodes are assigned unique indices upon insertion since values may not be unique. Their indices are only used
