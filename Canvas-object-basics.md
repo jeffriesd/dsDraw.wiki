@@ -15,3 +15,30 @@ Invoking the array constructor creates a new array object, registers it with the
 # Parent vs. child
 The parent/child distinction is important to make for several reasons. First, child objects should be configurable as individuals and as a family of individuals. For instance, the user can hide array indices for the entire array, or 
 only for selected elements. Another reason for this hierarchy is that actions on a child can affect their siblings, like when a user moves an array cell or linked list node, the entire structure gets moved with it. 
+
+
+# Methods
+All canvas objects support the following  methods:
+
+### x()
+Return (top-left) x coordinate of canvas object.
+```
+x = myArray.x();
+```
+### y()
+Return (top-left) y coordinate of canvas object.
+```
+y = myArray.y();
+```
+
+### width()
+Return width of canvas object.
+```
+w = myArray.width();
+```
+
+### height()
+Return height of canvas object.
+```
+h = myArray.height();
+```
