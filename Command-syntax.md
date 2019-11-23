@@ -24,9 +24,8 @@ Variable names must start with a letter and can be followed by 0 or more letters
 Variables can be assigned any value, including references to canvas objects, user-defined functions, etc.
 
 # Canvas Object Labels
-Canvas object labels are like normal variables but they are global in scope and exist in a different namespace. This is motivated by the fact that they all share a single canvas, so they can't be split into different namespace at different levels of a call stack like normal variables. They are unique and are automatically generated starting with the first letter of the object's type. To avoid duplicate names, increasing integers are appended to the name until a unique one is found. 
+Canvas object labels are like normal variables but they are global in scope and exist in a different namespace. This is motivated by the fact that they all share a single canvas, so they can't be split into different namespace at different levels of a call stack like normal variables. They are unique and are automatically generated starting with the first letter of the object's type. To avoid duplicate names, increasing integers are appended to the name until a unique one is found. For example:     
 
-for example:   
 ```
 bst()         // assigned label 'b'
 bst()         // assigned label 'b1'
@@ -74,16 +73,18 @@ $a = array()   // sets array's label to 'a'
 The language supports C-like expressions using familiar operators (ranked from lowest precedence to highest)  
 
 ## Arithmetic
-* Addition (+)  
-* Subtraction (-)  
+* Addition (+)    
+* Subtraction (-)    
 * Multiplication (*)   
-* Division (float or int) (/) 
-* Exponentiation (right associative) (^)   
-* Unary negation (-)  
+* Division (float or int) (/)   
+* Exponentiation (right associative) (^)     
+* Unary negation (-)      
+
 ## Boolean  
 * Logical or (||)  
 * Logical and (&&)  
 * Logical not (!)  
+
 ## Comparison  
 * Equivalence (==)  
 * Non-equivalence (!=)  
