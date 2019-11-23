@@ -63,12 +63,14 @@ The default value for ms is 100 and the minimum is 20.
 
 The pathDict argument is a dictionary of the following form:
 {
-  obj1 : { startPos : { x : 100, y : 200 } , endPos: { x : 200, y: 300 }, startTime : 0, endTime : 3 }, 
+  obj1 : { startPos : { x : 100, y : 200 } , 
+           endPos: { x : 200, y: 300 }, 
+           startTime : 0, endTime : 3 }, 
   obj2 : { ... },
   ...,
 }
 
-They keys must be labels of canvas objects and the entry for each object 
+The keys must be labels of canvas objects and the entry for each object 
 must be a dictionary with the following restrictions:
 - required keys: endPos, endTime (startPos and startTime can be inferred as the objects 
   prior position and 0, respectively)
@@ -89,7 +91,9 @@ The canvas is locked for the duration of an interpolate command.
 ```
 
 interpolate({
-  obj1 : { startPos : { x : 100, y : 200 } , endPos: { x : 200, y: 300 }, startTime : 0, endTime : 3 }, 
+  obj1 : { startPos : { x : 100, y : 200 } , 
+           endPos: { x : 200, y: 300 }, 
+           startTime : 0, endTime : 3 }, 
   obj2 : { ... },
   ...
-})
+}, msPerFrame)
