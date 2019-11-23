@@ -44,12 +44,19 @@ tr(a, 100, 0)       // 'tr' is an alias of translate
 ```
 
 ## moveTo(CanvasObject obj, Number x, Number y)
-Move `obj` to coordinates `(x, y)`. Exception is thrown if `obj` is not a canvas object, `dx` is not a number, 
-or `dy` is not a number. 
+Move `obj` to coordinates `(x, y)`. Exception is thrown if `obj` is not a canvas object, `x` is not a number, 
+or `y` is not a number. 
 ```
-a = array()
-moveTo(a, 100, 10)
-mt(a, 100, 10)     // 'mt' is an alias of moveTo
+a = array();
+moveTo(a, 100, 10);
+mt(a, 100, 10);     // 'mt' is an alias of moveTo
+```
+
+## resize(CanvasObject obj, Number w, Number h)
+Resize `obj` to have width `w` and height `h`. Exception is thrown if `obj` is not a canvas object, `w` is not a number, or `h` is not a number. 
+```
+r = rbox();
+resize(r, 400, 100); 
 ```
 
 # Macro animation commands
